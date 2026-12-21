@@ -1,0 +1,13 @@
+profiles:
+  default:
+    fqbn: 
+    platforms:
+      - platform: arduino:zephyr
+    libraries:
+      - dependency: Adafruit BusIO (1.17.4)
+      - Adafruit GFX Library (2.0.1)
+      - Adafruit ST7735 and ST7789 Library (1.12.0)
+      - dependency: Adafruit seesaw Library (1.8.0)
+      - dependency: SD (1.3.0)
+
+default_profile: default

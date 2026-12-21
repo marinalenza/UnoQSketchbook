@@ -1,0 +1,5 @@
+# 😀 RTOStest
+
+
+Zephyr OS test
+
